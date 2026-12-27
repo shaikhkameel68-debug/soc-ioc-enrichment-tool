@@ -22,5 +22,5 @@ During SOC L1 triage, manually checking multiple IPs, domains, and file hashes o
 | IP | `93[.]152[.]209[.]36` | 9/92 | 0% | **HIGH - MALICIOUS** |
 | IP | `8[.]8[.]8[.]8` | 0/92 | 0% | **LOW - CLEAN** |
 
-> **Analyst Note:** The phishing sender domain (`kkn40hari[.]acssn[.]com[.]ng`) returned `0/92` on VirusTotal, showing why SOC analysts should never rely on a single threat intel source and must combine API checks with email header and authentication analysis.
+> **Analyst Note:** The phishing sender domain (`kkn40hari[.]acssn[.]com[.]ng`) returned `0/92` on VirusTotal, showing why SOC analysts should never rely on a single threat intel source and must combine API checks with email header and authentication analysis. 
 
