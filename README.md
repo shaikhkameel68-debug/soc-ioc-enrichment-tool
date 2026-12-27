@@ -24,8 +24,3 @@ During SOC L1 triage, manually checking multiple IPs, domains, and file hashes o
 
 > **Analyst Note:** The phishing sender domain (`kkn40hari[.]acssn[.]com[.]ng`) returned `0/92` on VirusTotal, showing why SOC analysts should never rely on a single threat intel source and must combine API checks with email header and authentication analysis.
 
-## How to Run
-1. Clone the repository:
-   ```bash
-   git clone [https://github.com/shaikhkameel68-debug/soc-ioc-enrichment-tool.git](https://github.com/shaikhkameel68-debug/soc-ioc-enrichment-tool.git)
-   cd soc-ioc-enrichment-tool
